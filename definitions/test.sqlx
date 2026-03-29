@@ -1,0 +1,11 @@
+config {
+    type: "table"
+}
+
+SELECT
+  fruit,
+  SUM(count) AS count
+FROM
+  ${ref("quickstart-table")}
+GROUP BY
+  1
